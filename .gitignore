@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+output/
+*.bam
+*.bai
+*.sam
+*.fq
+*.fq.gz
+*.fastq
+*.fastq.gz
+*.fa
+*.fasta
+.DS_Store
