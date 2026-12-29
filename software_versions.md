@@ -10,6 +10,7 @@ These are the versions actually used for the revised Table S6 coverage calculati
 | Pipeline control and consensus calling | Python | 3.10.19 |
 | Multiple alignment | MAFFT | 7.526 |
 | Maximum-likelihood tree | IQ-TREE | 3.0.1 for Windows 64-bit, built 5 May 2025 |
+| Time calibration | TreeTime (`phylo-treetime`) | 0.12.1 |
 | Figure plotting | R | 4.3.1 |
 | Figure plotting | ape | 5.8.1 |
 | Figure plotting | ggplot2 | 3.5.2 |

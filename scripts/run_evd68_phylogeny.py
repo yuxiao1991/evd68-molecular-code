@@ -2,7 +2,8 @@
 # -*- coding: utf-8 -*-
 """Figure 3 phylogeny program.
 
-This is the program used to produce Figure 3.
+This program builds the maximum-likelihood tree used for Figure 3.
+The submitted Figure 3 is the time tree drawn by date_figure3_timetree.py.
 Local absolute paths and laboratory sample barcodes have been replaced
 with English placeholders in angle brackets. Replace those placeholders
 with local paths before any rerun. Sequence files are not included.
