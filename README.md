@@ -66,7 +66,7 @@ Coverage is the percentage of mapping-reference positions with depth at least 1x
 5. Infer a tree with IQ-TREE 3.0.1: `-m MFP -B 1000 --alrt 1000 -T AUTO -o AY426531.1`.
 6. Draw an intermediate rectangular maximum-likelihood tree with R 4.3.1, rooted on AY426531.1.
 7. Time-calibrate that tree with TreeTime 0.12.1, keeping the Fermon root. Study specimens are dated by collection month. Background genomes use GenBank collection dates. AY426531.1 has no GenBank collection date and is dated to 1962.
-8. Draw the submitted rectangular time tree with collection year on the x-axis. Node labels remain the SH-aLRT and ultrafast bootstrap values from the maximum-likelihood tree.
+8. Draw the submitted rectangular time tree with collection year on the x-axis. Study samples are labeled with paper ID and collection month. Genome coverage is reported in Table S6 and is not annotated on Figure 3. Node labels remain the SH-aLRT and ultrafast bootstrap values from the maximum-likelihood tree.
 
 ## Run order
 

@@ -27,7 +27,6 @@ sample_info <- data.frame(
     "Symptomatic", "Symptomatic", "Asymptomatic"
   ),
   month = c("2024-05", "2024-11", "2024-07", "2024-05", "2024-10", "2024-07", "2024-06"),
-  cov4 = c(77.20, 91.98, 88.07, 72.70, 78.84, 93.30, 71.47),
   stringsAsFactors = FALSE
 )
 
@@ -39,7 +38,7 @@ tip_df <- tip_df[match(tree$tip.label, tip_df$label), ]
 tip_df$group <- ifelse(!is.na(tip_df$status), tip_df$status, "Reference")
 tip_df$display <- ifelse(
   !is.na(tip_df$status),
-  sprintf("%s (%s, 4x: %.1f%%)", tip_df$label, tip_df$month, tip_df$cov4),
+  sprintf("%s (%s)", tip_df$label, tip_df$month),
   paste(tip_df$label, tip_df$Genotype, tip_df$Country_Region, tip_df$Year, sep = " | ")
 )
 tip_df$face <- ifelse(tip_df$group == "Reference", "plain", "bold")
